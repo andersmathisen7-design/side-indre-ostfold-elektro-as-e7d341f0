@@ -1,0 +1,14 @@
+# Indre Østfold Elektro AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Mysen
+- E-post: post@ioe.no
+- Telefon: 69 84 55 00
+
+## Tjenester
+
+- Elektrisk installasjon: Arbeid på det faste elektriske anlegget i bygg, for deg som trenger elektriker i Mysen.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
